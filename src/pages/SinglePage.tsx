@@ -216,7 +216,7 @@ const SinglePage: React.FC = () => {
             { label: 'Role', value: 'Graphic Designer' },
             { label: 'Based in', value: 'India' },
             { label: 'Focus', value: 'UI/UX & Brand' },
-          ].map((field, i, arr) => (
+          ].map((field) => (
             <div key={field.label} className="hero-pill-field" style={{
               padding: '0.9rem 1.75rem',
               borderRight: '1px solid rgba(255,255,255,0.1)',
